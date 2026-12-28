@@ -52,7 +52,7 @@
     <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
   </a>
 
-  <a href="https://www.linkedin.com/in/julio-faria-1452b5380//" target="_blank">
+  <a href="https://www.linkedin.com/in/julio-faria-silva/" target="_blank">
     <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
 
