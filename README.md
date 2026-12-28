@@ -2,7 +2,6 @@
 
 <p>
   🙋‍♂️ Eu sou o Julio Faria<br>
-  💻 Apaixonado por tecnologia<br>
   🖥 Trabalho como Analista de Infraestrutura<br>
   🔐 Formado em Ciber Segurança, Pós-Graduado em Infraestrutura de TI e estudante de Engenharia de Dados
 </p>
